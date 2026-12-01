@@ -92,8 +92,8 @@ Da mesma forma, a substituição entre ônibus e aplicativos de transporte e os 
 
 ## Fontes de dados
 
-- SPTrans — Dados mensais de passageiros do transporte público por ônibus.
-- Prefeitura de São Paulo — Histórico das tarifas municipais.
+- SPTrans: Dados mensais de passageiros do transporte público por ônibus.
+- Prefeitura de São Paulo: Histórico das tarifas municipais.
 
 ## Contexto acadêmico
 
